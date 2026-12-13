@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Digital Studio 12</string>
+    <string name="studio_subtitle">PRO AUDIO WORKSTATION</string>
+    <string name="nav_project">Project</string>
+    <string name="nav_arrange">Arrange</string>
+    <string name="nav_mixer">MixConsole</string>
+    <string name="nav_editor">Audio Editor</string>
+    <string name="nav_plugins">Plugins</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_audio_settings">Audio</string>
+    <string name="transport_rewind">Rewind to start</string>
+    <string name="transport_stop">Stop transport</string>
+    <string name="transport_play">Play or pause</string>
+    <string name="transport_record">Record armed tracks</string>
+    <string name="transport_loop">Toggle cycle loop</string>
+    <string name="transport_metronome">Toggle metronome click</string>
+    <string name="action_add_track">Add Track</string>
+    <string name="action_import_audio">Import Audio</string>
+    <string name="action_export_mix">Export Mixdown</string>
+    <string name="action_projects">Projects</string>
+    <string name="action_presets">Presets</string>
+    <string name="mic_permission_required">Microphone access is required for live audio recording.</string>
+    <string name="grant_mic_permission">Enable Mic</string>
+</resources>

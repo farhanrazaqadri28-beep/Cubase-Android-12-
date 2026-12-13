@@ -1,0 +1,6 @@
+{
+  "name": "Digital Studio 12",
+  "description": "Professional Android Digital Audio Workstation with multitrack recording, Cubase-inspired dark mixer, 4-band parametric EQ, compressor, reverb, and stereo Ping Pong Delay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
